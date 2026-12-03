@@ -1,0 +1,1373 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jaruwat Chansamu (จารุวัต ชาญสมุห์) — Sound Designer</title>
+  <meta name="description" content="พอร์ตโฟลิโอของ จารุวัต ชาญสมุห์ (Jaruwat Chansamu) — Film / TV / Commercial Sound Designer & Gaming Content Creator" />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-primary: #09090b;
+      --bg-secondary: #111114;
+      --bg-card: #16161a;
+      --bg-card-hover: #1e1e24;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.18);
+      --text-primary: #f4f4f6;
+      --text-secondary: #a1a1aa;
+      --text-muted: #71717a;
+      --accent-amber: #f59e0b;
+      --accent-amber-soft: rgba(245, 158, 11, 0.12);
+      --accent-line: #06c755;
+      --accent-line-soft: rgba(6, 199, 85, 0.12);
+      --font-sans: 'Prompt', 'Noto Sans Thai', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif: 'Instrument Serif', Georgia, serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      overflow-x: hidden;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      background-image:
+        radial-gradient(circle at 80% 10%, rgba(245, 158, 11, 0.06), transparent 35%),
+        radial-gradient(circle at 15% 60%, rgba(255, 255, 255, 0.025), transparent 40%);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation Bar */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(9, 9, 11, 0.85);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-primary);
+    }
+
+    .brand span {
+      color: var(--accent-amber);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      transition: color 0.2s ease;
+      font-weight: 400;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--text-primary);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      background: var(--text-primary);
+      color: var(--bg-primary) !important;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-1px);
+      opacity: 0.92;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 130px 0 90px;
+      border-bottom: 1px solid var(--border-subtle);
+      position: relative;
+    }
+
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
+      -webkit-mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 880px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 15px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      margin-bottom: 24px;
+    }
+
+    .eq-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 3px;
+      height: 14px;
+    }
+
+    .eq-bars span {
+      width: 3px;
+      background: var(--accent-amber);
+      border-radius: 2px;
+      animation: eqPulse 1.1s ease-in-out infinite;
+    }
+
+    .eq-bars span:nth-child(1) { height: 6px; animation-delay: 0s; }
+    .eq-bars span:nth-child(2) { height: 14px; animation-delay: 0.2s; }
+    .eq-bars span:nth-child(3) { height: 9px; animation-delay: 0.4s; }
+    .eq-bars span:nth-child(4) { height: 12px; animation-delay: 0.15s; }
+
+    @keyframes eqPulse {
+      0%, 100% { transform: scaleY(0.45); }
+      50% { transform: scaleY(1); }
+    }
+
+    .hero-title {
+      font-size: clamp(3.2rem, 8vw, 6.2rem);
+      font-weight: 700;
+      line-height: 0.98;
+      letter-spacing: -0.03em;
+      margin-bottom: 18px;
+      color: var(--text-primary);
+    }
+
+    .hero-title em {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 400;
+      color: #e4e4e7;
+      display: block;
+      font-size: clamp(3.4rem, 8.5vw, 6.6rem);
+    }
+
+    .hero-thai-sub {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      font-size: clamp(1.05rem, 2.2vw, 1.35rem);
+      margin-bottom: 22px;
+    }
+
+    .thai-name-tag {
+      background: var(--accent-amber-soft);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      color: #fef3c7;
+      padding: 4px 14px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+
+    .hero-role-text {
+      color: var(--accent-amber);
+      font-weight: 500;
+    }
+
+    .hero-desc {
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+      max-width: 720px;
+      margin-bottom: 34px;
+      line-height: 1.75;
+    }
+
+    .hero-desc strong {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      border: 1px solid transparent;
+      font-family: var(--font-sans);
+    }
+
+    .btn-primary {
+      background: var(--text-primary);
+      color: var(--bg-primary);
+    }
+
+    .btn-primary:hover {
+      background: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--accent-amber);
+      transform: translateY(-2px);
+    }
+
+    /* Section Base */
+    section {
+      padding: 96px 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-kicker {
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-amber);
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .section-heading {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      font-weight: 700;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin-bottom: 28px;
+      color: var(--text-primary);
+    }
+
+    .section-heading span {
+      font-weight: 300;
+      color: var(--text-secondary);
+    }
+
+    /* 01 About */
+    .about-layout {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 44px;
+      align-items: start;
+    }
+
+    .about-text p {
+      color: var(--text-secondary);
+      font-size: 1.03rem;
+      margin-bottom: 18px;
+      line-height: 1.8;
+    }
+
+    .about-text strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .about-highlights {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .highlight-item {
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 14px;
+    }
+
+    .highlight-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .highlight-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .highlight-value {
+      font-size: 0.98rem;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    /* 02 Works */
+    .works-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .work-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.25s ease;
+      position: relative;
+    }
+
+    .work-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-strong);
+      transform: translateY(-3px);
+    }
+
+    .work-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .work-platform {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .platform-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .platform-icon.yt {
+      background: rgba(239, 68, 68, 0.14);
+      border: 1px solid rgba(239, 68, 68, 0.3);
+      color: #f87171;
+    }
+
+    .platform-icon.tt {
+      background: rgba(34, 211, 238, 0.12);
+      border: 1px solid rgba(34, 211, 238, 0.28);
+      color: #22d3ee;
+    }
+
+    .work-sub {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 2px;
+    }
+
+    .work-sub.yt { color: #f87171; }
+    .work-sub.tt { color: #22d3ee; }
+
+    .work-title {
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .arrow-circle {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-secondary);
+      flex-shrink: 0;
+      transition: all 0.2s ease;
+    }
+
+    .work-card:hover .arrow-circle {
+      background: var(--text-primary);
+      color: var(--bg-primary);
+      border-color: var(--text-primary);
+    }
+
+    .work-desc {
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+      margin-bottom: 22px;
+      line-height: 1.7;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      font-size: 0.8rem;
+      padding: 5px 12px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+    }
+
+    /* 03 Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .skill-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 26px;
+    }
+
+    .skill-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .skill-card-title {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .skill-badge {
+      font-size: 0.75rem;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--accent-amber-soft);
+      color: var(--accent-amber);
+      font-weight: 500;
+    }
+
+    .skill-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .skill-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .skill-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-amber);
+      margin-top: 9px;
+      flex-shrink: 0;
+    }
+
+    .skill-list strong {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    /* 04 Resume */
+    .resume-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 36px;
+    }
+
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .timeline-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 24px 28px;
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 24px;
+    }
+
+    .timeline-date {
+      font-size: 0.88rem;
+      color: var(--accent-amber);
+      font-weight: 500;
+    }
+
+    .timeline-role {
+      font-size: 1.12rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .timeline-org {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .timeline-detail {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    /* 05 Contact */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .contact-form-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 28px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .form-control:focus {
+      border-color: var(--accent-amber);
+    }
+
+    textarea.form-control {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .social-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .social-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 18px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .social-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-strong);
+      transform: translateX(4px);
+    }
+
+    .social-card.line-card {
+      border-color: rgba(6, 199, 85, 0.35);
+      background: linear-gradient(90deg, rgba(6, 199, 85, 0.08), var(--bg-card));
+    }
+
+    .social-card.line-card:hover {
+      border-color: var(--accent-line);
+    }
+
+    .social-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .social-icon-box {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.05);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-primary);
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .line-card .social-icon-box {
+      background: var(--accent-line-soft);
+      color: var(--accent-line);
+    }
+
+    .social-name {
+      font-weight: 600;
+      font-size: 1rem;
+      color: var(--text-primary);
+    }
+
+    .social-handle {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .location-box {
+      margin-top: 6px;
+      padding: 16px 20px;
+      border-radius: 12px;
+      background: var(--bg-secondary);
+      border: 1px dashed var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #18181b;
+      color: #f4f4f6;
+      border: 1px solid var(--accent-amber);
+      padding: 14px 20px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+      opacity: 0;
+      transform: translateY(16px);
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 999;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Footer */
+    footer {
+      padding: 36px 0;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .about-layout,
+      .works-grid,
+      .skills-grid,
+      .contact-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background: var(--bg-secondary);
+        flex-direction: column;
+        padding: 20px 24px;
+        border-bottom: 1px solid var(--border-subtle);
+        gap: 16px;
+        align-items: flex-start;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .mobile-menu-btn {
+        display: inline-block;
+      }
+    }
+
+    /* Print / PDF Styling */
+    @media print {
+      header, .hero-actions, .contact-form-card, .toast {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+        color: #111111;
+      }
+      section {
+        padding: 32px 0;
+        border-color: #dddddd;
+      }
+      .work-card, .skill-card, .timeline-item, .about-highlights, .social-card {
+        background: #fafafa;
+        border-color: #cccccc;
+        color: #111111;
+      }
+      .section-heading, .hero-title, .work-title, .skill-card-title, .timeline-role, .social-name {
+        color: #000000;
+      }
+      .about-text p, .work-desc, .skill-list li, .timeline-detail, .social-handle {
+        color: #333333;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#top" class="brand">JC<span>.</span> จารุวัต ชาญสมุห์</a>
+      
+      <button class="mobile-menu-btn" id="menuBtn" aria-label="เปิดเมนู">เมนู</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#works">Works</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <a href="https://www.instagram.com/vvyulekwrhx/" target="_blank" rel="noopener noreferrer" class="nav-cta">
+            ติดต่อทาง IG ↗
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="top">
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <div class="eq-bars" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <span>Sound Designer · Film / TV / Commercial Sound Designer</span>
+        </div>
+
+        <h1 class="hero-title">
+          Jaruwat
+          <em>Chansamu</em>
+        </h1>
+
+        <div class="hero-thai-sub">
+          <span class="thai-name-tag">จารุวัต ชาญสมุห์</span>
+          <span class="hero-role-text">· นักออกแบบเสียงสำหรับภาพยนตร์ โทรทัศน์ และงานโฆษณา</span>
+        </div>
+
+        <p class="hero-desc">
+          สร้างสรรค์มิติของเสียงและอารมณ์ร่วมให้ทุกเฟรมภาพมีชีวิต ครอบคลุมกระบวนการ Audio Post-Production อย่างครบวงจร ตั้งแต่การตัดต่อบทพูด (<strong>Dialogue Editing</strong>) การออกแบบเอฟเฟกต์เสียง (<strong>SFX Design</strong>) ไปจนถึงการมิกซ์และมาสเตอร์เสียงภาพยนตร์ (<strong>Mix &amp; Master — Film</strong>) รวมถึงการสร้างสรรค์ผลงานเกี่ยวกับเกมและทำช่อง YouTube
+        </p>
+
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">ดูผลงานและช่อง YouTube</a>
+          <a href="https://www.instagram.com/vvyulekwrhx/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            ติดต่อผ่าน Instagram (@vvyulekwrhx) ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 — About -->
+    <section id="about">
+      <div class="container">
+        <div class="section-kicker">01 — แนะนำตัว (ABOUT)</div>
+        <h2 class="section-heading">เสียงคือ<span>ภาษาของภาพยนตร์และสื่อบันเทิง</span></h2>
+
+        <div class="about-layout">
+          <div class="about-text">
+            <p>
+              สวัสดีครับ ผมชื่อ <strong>จารุวัต ชาญสมุห์ (Jaruwat Chansamu)</strong> ทำงานในสาย <strong>Film, TV และ Commercial Sound Designer</strong> ที่หลงใหลในการเล่าเรื่องผ่านมิติของเสียงและการออกแบบซาวด์ประกอบภาพ
+            </p>
+            <p>
+              ผมให้ความสำคัญกับทุกรายละเอียดในกระบวนการ Audio Post-Production เริ่มตั้งแต่การคัดแยกและตัดต่อบทพูดให้คมชัดเป็นธรรมชาติ (<strong>Dialogue Editing</strong>) การออกแบบและสร้างสรรค์เสียงเอฟเฟกต์เฉพาะตัว (<strong>SFX Design</strong>) ไปจนถึงขั้นตอนการมิกซ์และมาสเตอร์เสียงภาพยนตร์และงานโฆษณา (<strong>Mix &amp; Master — Film</strong>) เพื่อให้ผลงานพร้อมออกฉายทั้งในโรงภาพยนตร์ โทรทัศน์ และแพลตฟอร์มออนไลน์อย่างสมบูรณ์แบบ
+            </p>
+            <p>
+              นอกจากงานด้านภาพยนตร์และโฆษณาแล้ว ผมยังทำผลงานเกี่ยวกับ<strong>เกม</strong>และสร้างสรรค์คอนเทนต์บนช่อง YouTube (<strong>@Zzzerser</strong>) เพื่อถ่ายทอดไอเดียการตัดต่อและการออกแบบซาวด์ให้เข้าถึงผู้ชมอย่างต่อเนื่อง
+            </p>
+          </div>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-label">ชื่อ - นามสกุล</div>
+              <div class="highlight-value">จารุวัต ชาญสมุห์ (Jaruwat Chansamu)</div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-label">ตำแหน่งหลัก</div>
+              <div class="highlight-value">Film / TV / Commercial Sound Designer</div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-label">ความเชี่ยวชาญเฉพาะทาง</div>
+              <div class="highlight-value">Dialogue Editing · SFX Design · Mix &amp; Master — Film</div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-label">ช่องทางผลงานออนไลน์</div>
+              <div class="highlight-value">YouTube (@Zzzerser) · TikTok (@baiyaa.y)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 — Works -->
+    <section id="works">
+      <div class="container">
+        <div class="section-kicker">02 — ผลงานที่คัดสรร (WORKS)</div>
+        <h2 class="section-heading">ผลงานและ<span>ช่องทางโชว์เคส</span></h2>
+
+        <div class="works-grid">
+          <!-- YouTube Card -->
+          <a href="https://www.youtube.com/@Zzzerser" target="_blank" rel="noopener noreferrer" class="work-card">
+            <div>
+              <div class="work-card-top">
+                <div class="work-platform">
+                  <div class="platform-icon yt" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="work-sub yt">ช่อง YOUTUBE หลัก · GAMING &amp; SOUND</div>
+                    <h3 class="work-title">YouTube — @Zzzerser</h3>
+                  </div>
+                </div>
+                <span class="arrow-circle" aria-hidden="true">↗</span>
+              </div>
+
+              <p class="work-desc">
+                ช่อง YouTube รวบรวมผลงานเกี่ยวกับเกม วิดีโอคอนเทนต์เกมมิ่ง งานตัดต่อ การออกแบบซาวด์ และโปรเจกต์วิดีโอฉบับเต็ม สามารถกดเข้าไปรับชมผลงานในช่องได้โดยตรง
+              </p>
+            </div>
+
+            <div class="tag-list">
+              <span class="tag">ผลงานเกี่ยวกับเกม</span>
+              <span class="tag">YouTube Creator</span>
+              <span class="tag">SFX &amp; Editing</span>
+            </div>
+          </a>
+
+          <!-- TikTok Card -->
+          <a href="https://www.tiktok.com/@baiyaa.y?lang=th-TH" target="_blank" rel="noopener noreferrer" class="work-card">
+            <div>
+              <div class="work-card-top">
+                <div class="platform-icon tt" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="work-sub tt">ช่อง TIKTOK โชว์ผลงาน · GAMING CLIPS</div>
+                  <h3 class="work-title">TikTok — @baiyaa.y</h3>
+                </div>
+              </div>
+              <span class="arrow-circle" aria-hidden="true">↗</span>
+            </div>
+
+            <p class="work-desc">
+              คลิปสั้นผลงานเกี่ยวกับเกม ไฮไลต์การเล่นเกม การตัดต่อจังหวะเสียงและซาวด์เอฟเฟกต์ประกอบคอนเทนต์ สำหรับรับชมแบบกระชับบน TikTok
+            </p>
+
+            <div class="tag-list">
+              <span class="tag">ผลงานเกี่ยวกับเกม</span>
+              <span class="tag">คลิปสั้น TikTok</span>
+              <span class="tag">Sound &amp; Video Editing</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — Skills -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-kicker">03 — ทักษะและเครื่องมือ (SKILLS &amp; TOOLS)</div>
+        <h2 class="section-heading">ความเชี่ยวชาญ<span>ด้านเสียงและงานตัดต่อ</span></h2>
+
+        <div class="skills-grid">
+          <!-- Film Sound -->
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <h3 class="skill-card-title">Film Sound</h3>
+              <span class="skill-badge">Post-Production</span>
+            </div>
+            <ul class="skill-list">
+              <li>
+                <span class="skill-dot"></span>
+                <div><strong>Dialogue Editing</strong> — คัดแยก ลบเสียงรบกวน และเรียบเรียงบทพูดให้คมชัดและต่อเนื่อง</div>
+              </li>
+              <li>
+                <span class="skill-dot"></span>
+                <div><strong>Editing</strong> — ตัดต่อเสียงและซิงก์เสียงเข้ากับภาพยนตร์ โทรทัศน์ และวิดีโอคอนเทนต์</div>
+              </li>
+              <li>
+                <span class="skill-dot"></span>
+                <div><strong>SFX Design</strong> — ออกแบบและสร้างสรรค์เสียงเอฟเฟกต์เฉพาะตัวเพื่อเพิ่มอารมณ์และความสมจริง</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Engineering -->
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <h3 class="skill-card-title">Engineering</h3>
+              <span class="skill-badge">Audio Mix</span>
+            </div>
+            <ul class="skill-list">
+              <li>
+                <span class="skill-dot"></span>
+                <div><strong>Mix &amp; Master — Film</strong> — มิกซ์และมาสเตอร์เสียงภาพยนตร์และงานโฆษณาให้ได้มาตรฐานออกอากาศและโรงภาพยนตร์</div>
+              </li>
+              <li>
+                <span class="skill-dot"></span>
+                <div><strong>Loudness &amp; Broadcast Standard</strong> — ควบคุมระดับความดังให้เหมาะกับทีวีและแพลตฟอร์มสตรีมมิง</div>
+              </li>
+              <li>
+                <span class="skill-dot"></span>
+                <div><strong>Dynamic &amp; Spatial Balance</strong> — จัดวางมิติเสียงพูด ดนตรี และเอฟเฟกต์ให้กลมกลืน</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Content & Tools -->
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <h3 class="skill-card-title">Content &amp; Workflow</h3>
+              <span class="skill-badge">Creator</span>
+            </div>
+            <ul class="skill-list">
+              <li>
+                <span class="skill-dot"></span>
+                <div><strong>Gaming Content Production</strong> — ผลิตและตัดต่อคอนเทนต์เกมสำหรับช่อง YouTube และ TikTok</div>
+              </li>
+              <li>
+                <span class="skill-dot"></span>
+                <div><strong>Commercial &amp; TV Audio</strong> — ออกแบบเสียงประกอบสปอตโฆษณาและรายการโทรทัศน์</div>
+              </li>
+              <li>
+                <span class="skill-dot"></span>
+                <div><strong>DAW &amp; Post Tools</strong> — ใช้งานซอฟต์แวร์ตัดต่อและมิกซ์เสียงระดับมาตรฐานอุตสาหกรรม</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 — Resume -->
+    <section id="resume">
+      <div class="container">
+        <div class="resume-header-row">
+          <div>
+            <div class="section-kicker">04 — ประวัติและประสบการณ์ (RESUME)</div>
+            <h2 class="section-heading" style="margin-bottom: 0;">เส้นทาง<span>การทำงานด้านเสียงและคอนเทนต์</span></h2>
+          </div>
+          <button onclick="window.print()" class="btn btn-secondary">
+            ดาวน์โหลด / พิมพ์ Resume (PDF) ↗
+          </button>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-date">ปัจจุบัน</div>
+            <div>
+              <h3 class="timeline-role">Film / TV / Commercial Sound Designer</h3>
+              <div class="timeline-org">Freelance &amp; Post-Production Projects</div>
+              <p class="timeline-detail">
+                รับผิดชอบงานออกแบบเสียง ตัดต่อบทพูด (Dialogue Editing) สร้างเสียงเอฟเฟกต์ (SFX Design) และมิกซ์/มาสเตอร์เสียงภาพยนตร์และโฆษณา (Mix &amp; Master — Film) สำหรับสื่อภาพยนตร์ โทรทัศน์ และออนไลน์
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">ปัจจุบัน</div>
+            <div>
+              <h3 class="timeline-role">YouTube &amp; TikTok Gaming Content Creator</h3>
+              <div class="timeline-org">YouTube (@Zzzerser) · TikTok (@baiyaa.y)</div>
+              <p class="timeline-detail">
+                วางแผน ผลิต และตัดต่อวิดีโอคอนเทนต์เกี่ยวกับเกม ออกแบบจังหวะภาพและเสียงเอฟเฟกต์เพื่อสร้างเอกลักษณ์ให้กับช่องบน YouTube และ TikTok
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 — Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-kicker">05 — ช่องทางติดต่อ (CONTACT)</div>
+        <h2 class="section-heading">ร่วมงานหรือ<span>สอบถามรายละเอียดเพิ่มเติม</span></h2>
+
+        <div class="contact-layout">
+          <!-- Quick Message Form -->
+          <div class="contact-form-card">
+            <h3 style="font-size: 1.2rem; margin-bottom: 6px;">ส่งข้อความด่วนถึง จารุวัต ชาญสมุห์</h3>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 20px;">
+              พิมพ์รายละเอียดโปรเจกต์ด้านล่าง แล้วกดส่งเพื่อคัดลอกข้อความและเปิดช่องแชตทันที
+            </p>
+
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="senderName">ชื่อผู้ติดต่อ / บริษัท</label>
+                <input type="text" id="senderName" class="form-control" placeholder="ระบุชื่อของคุณ" required />
+              </div>
+
+              <div class="form-group">
+                <label for="projectType">ประเภทงานที่สนใจ</label>
+                <input type="text" id="projectType" class="form-control" placeholder="เช่น Film Sound, Commercial Mix, SFX Design, Gaming Content" />
+              </div>
+
+              <div class="form-group">
+                <label for="messageText">รายละเอียดงาน</label>
+                <textarea id="messageText" class="form-control" placeholder="เล่าคร่าวๆ เกี่ยวกับโปรเจกต์ ระยะเวลา หรือสิ่งที่ต้องการให้ช่วยดูแล..." required></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">คัดลอกและทัก Instagram ↗</button>
+                <button type="button" id="copyLineMsgBtn" class="btn btn-secondary">คัดลอกและแอด Line (0980325620)</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Social Links -->
+          <div class="social-stack">
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/vvyulekwrhx/" target="_blank" rel="noopener noreferrer" class="social-card">
+              <div class="social-left">
+                <div class="social-icon-box">IG</div>
+                <div>
+                  <div class="social-name">Instagram</div>
+                  <div class="social-handle">@vvyulekwrhx — ช่องทางติดต่อหลัก</div>
+                </div>
+              </div>
+              <span style="color: var(--text-secondary);">↗</span>
+            </a>
+
+            <!-- Line -->
+            <div class="social-card line-card" id="lineCopyCard" role="button" tabindex="0">
+              <div class="social-left">
+                <div class="social-icon-box">LINE</div>
+                <div>
+                  <div class="social-name">Line — 0980325620</div>
+                  <div class="social-handle">คลิกเพื่อคัดลอกเบอร์ / ไอดี Line ทันที</div>
+                </div>
+              </div>
+              <span style="color: var(--accent-line); font-size: 0.85rem; font-weight: 500;">คัดลอก</span>
+            </div>
+
+            <!-- YouTube -->
+            <a href="https://www.youtube.com/@Zzzerser" target="_blank" rel="noopener noreferrer" class="social-card">
+              <div class="social-left">
+                <div class="social-icon-box" style="color: #f87171;">YT</div>
+                <div>
+                  <div class="social-name">YouTube</div>
+                  <div class="social-handle">@Zzzerser — ช่องผลงานเกี่ยวกับเกม</div>
+                </div>
+              </div>
+              <span style="color: var(--text-secondary);">↗</span>
+            </a>
+
+            <!-- TikTok -->
+            <a href="https://www.tiktok.com/@baiyaa.y?lang=th-TH" target="_blank" rel="noopener noreferrer" class="social-card">
+              <div class="social-left">
+                <div class="social-icon-box" style="color: #22d3ee;">TT</div>
+                <div>
+                  <div class="social-name">TikTok</div>
+                  <div class="social-handle">@baiyaa.y — คลิปสั้นผลงานเกม</div>
+                </div>
+              </div>
+              <span style="color: var(--text-secondary);">↗</span>
+            </a>
+
+            <!-- Fastwork -->
+            <a href="https://fastwork.co/" target="_blank" rel="noopener noreferrer" class="social-card">
+              <div class="social-left">
+                <div class="social-icon-box" style="color: #60a5fa;">FW</div>
+                <div>
+                  <div class="social-name">Fastwork</div>
+                  <div class="social-handle">ติดต่องานฟรีแลนซ์ด้านเสียงและตัดต่อ</div>
+                </div>
+              </div>
+              <span style="color: var(--text-secondary);">↗</span>
+            </a>
+
+            <div class="location-box">
+              <span>📍</span>
+              <span>ประเทศไทย (Thailand) · พร้อมรับงานทั้งแบบ Remote Online และเข้าสตูดิโอ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 จารุวัต ชาญสมุห์ (Jaruwat Chansamu) — Film / TV / Commercial Sound Designer</div>
+      <div>YouTube: @Zzzerser · IG: @vvyulekwrhx · Line: 0980325620</div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast">คัดลอกข้อมูลเรียบร้อยแล้ว</div>
+
+  <script>
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    menuBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+      });
+    });
+
+    // Toast Helper
+    const toast = document.getElementById('toast');
+    let toastTimer;
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove('show');
+      }, 3200);
+    }
+
+    // Fallback Clipboard Helper (works reliably in iFrame & modern browsers)
+    function copyTextToClipboard(text, onSuccess) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(onSuccess).catch(() => {
+          fallbackCopyText(text, onSuccess);
+        });
+      } else {
+        fallbackCopyText(text, onSuccess);
+      }
+    }
+
+    function fallbackCopyText(text, onSuccess) {
+      const textArea = document.createElement('textarea');
+      textArea.value = text;
+      textArea.style.position = 'fixed';
+      textArea.style.left = '-9999px';
+      document.body.appendChild(textArea);
+      textArea.focus();
+      textArea.select();
+      try {
+        document.execCommand('copy');
+        if (onSuccess) onSuccess();
+      } catch (err) {
+        console.error('Copy failed', err);
+      }
+      document.body.removeChild(textArea);
+    }
+
+    // Copy Line ID
+    const lineCopyCard = document.getElementById('lineCopyCard');
+    function copyLineId() {
+      copyTextToClipboard('0980325620', () => {
+        showToast('คัดลอกเบอร์ / ไอดี Line: 0980325620 เรียบร้อยแล้ว!');
+      });
+    }
+    lineCopyCard.addEventListener('click', copyLineId);
+    lineCopyCard.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        copyLineId();
+      }
+    });
+
+    // Build Contact Message
+    function buildMessage() {
+      const name = document.getElementById('senderName').value.trim() || 'ผู้ติดต่อ';
+      const type = document.getElementById('projectType').value.trim() || 'งานด้านเสียง / ตัดต่อ';
+      const msg = document.getElementById('messageText').value.trim() || 'สนใจติดต่องานครับ';
+      return `สวัสดีครับคุณจารุวัต ชาญสมุห์\nจาก: ${name}\nประเภทงาน: ${type}\nรายละเอียด: ${msg}`;
+    }
+
+    // Submit to Instagram
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const fullText = buildMessage();
+      copyTextToClipboard(fullText, () => {
+        showToast('คัดลอกข้อความแล้ว กำลังเปิดหน้า Instagram (@vvyulekwrhx)...');
+        setTimeout(() => {
+          window.open('https://www.instagram.com/vvyulekwrhx/', '_blank', 'noopener,noreferrer');
+        }, 700);
+      });
+    });
+
+    // Copy Message & Line ID
+    document.getElementById('copyLineMsgBtn').addEventListener('click', () => {
+      const fullText = buildMessage();
+      const combined = `Line ID: 0980325620\n\n${fullText}`;
+      copyTextToClipboard(combined, () => {
+        showToast('คัดลอกข้อความและ Line: 0980325620 แล้ว สามารถนำไปวางในแอป Line ได้ทันที!');
+      });
+    });
+  </script>
+</body>
+</html>
